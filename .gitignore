@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local IDE configuration may contain machine-specific paths or settings.
+.idea/
+.vscode/
